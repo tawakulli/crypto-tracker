@@ -1,0 +1,214 @@
+.App {
+  min-height: 100vh;
+}
+
+.landing {
+  min-height: 100vh;
+  padding: 48px 22px 64px;
+  background:
+    linear-gradient(135deg, rgba(9, 38, 72, 0.94), rgba(14, 87, 110, 0.86)) top / 100% 330px no-repeat,
+    #eef3f6;
+  color: #17202a;
+}
+
+.landing__header {
+  width: min(1180px, 100%);
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.landing__eyebrow {
+  margin: 0 0 8px;
+  color: #b7f4dc;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.landing h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1;
+}
+
+.landing__search {
+  width: min(420px, 100%);
+  padding: 10px 14px 12px;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(3, 18, 38, 0.18);
+  text-align: left;
+}
+
+.landing__search span {
+  display: block;
+  margin-bottom: 6px;
+  color: #68727d;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.landing__search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: #17202a;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.landing__search input::placeholder {
+  color: #9ba5ad;
+}
+
+.coin-grid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.coin-card {
+  min-height: 230px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #dce4e8;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 14px 34px rgba(15, 35, 50, 0.08);
+  text-align: left;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.coin-card:hover {
+  transform: translateY(-3px);
+  border-color: #9cc9c0;
+  box-shadow: 0 18px 42px rgba(15, 35, 50, 0.13);
+}
+
+.coin-card__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.coin-card__image {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.coin-card__identity h2 {
+  margin: 0 0 5px;
+  color: #101820;
+  font-size: 1.08rem;
+  line-height: 1.2;
+}
+
+.coin-card__identity span {
+  display: inline-flex;
+  min-width: 48px;
+  justify-content: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #f2c94c;
+  color: #27313a;
+  font-size: 0.72rem;
+  font-weight: 900;
+}
+
+.coin-card__price {
+  margin: 22px 0;
+}
+
+.coin-card__price span,
+.coin-card__meta span {
+  display: block;
+  margin-bottom: 5px;
+  color: #76818a;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.coin-card__price strong {
+  color: #0f2937;
+  font-size: 1.5rem;
+}
+
+.coin-card__meta {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid #eef2f4;
+}
+
+.coin-card__meta strong {
+  color: #27313a;
+  font-size: 0.92rem;
+}
+
+.coin-card__change--up {
+  color: #08875d !important;
+}
+
+.coin-card__change--down {
+  color: #d64545 !important;
+}
+
+.landing__empty,
+.loader {
+  width: min(520px, 100%);
+  margin: 72px auto 0;
+  padding: 28px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 16px 36px rgba(15, 35, 50, 0.1);
+  color: #44505a;
+  text-align: center;
+}
+
+.loader img {
+  width: 84px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.loader h1 {
+  margin: 12px 0 0;
+  color: #27313a;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 720px) {
+  .landing {
+    padding: 32px 14px 44px;
+  }
+
+  .landing__header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .landing__search {
+    width: auto;
+  }
+
+  .coin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coin-card {
+    min-height: auto;
+  }
+}
